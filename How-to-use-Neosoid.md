@@ -1,4 +1,5 @@
 To use Neosoid you'll need to first download the latest version from [Releases](https://github.com/JanoschABR/neosoid/releases/).  
+At the time of writing this the newest version is `2.0.0`.  
 Make sure to choose the `neosoid_X-X-X.zip` and not the `Source Code`.
 
 After downloading the zip file, extract all of it's contents into a folder.  
