@@ -1,4 +1,4 @@
 - [Home](https://github.com/JanoschABR/neosoid/wiki)
-- [How to use](https://github.com/JanoschABR/neosoid/wiki/How-to-use)
+- [How to use Neosoid](https://github.com/JanoschABR/neosoid/wiki/How-to-use-Neosoid)
   - [Pulsoid](https://github.com/JanoschABR/neosoid/wiki/Pulsoid-Launch-Options)
   - [HypeRate](https://github.com/JanoschABR/neosoid/wiki/HypeRate-Launch-Options)
