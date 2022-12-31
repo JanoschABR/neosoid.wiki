@@ -19,7 +19,7 @@ The first command-line argument will always be the port that Neosoid uses to sen
 The second argument is the service identifier, which will choose what service to use.
 All following arguments are the options for the service, which are described on their respective pages.
 
-For Pulsoid, see the [Pulsoid](https://github.com/JanoschABR/neosoid/wiki/Pulsoid-Launch-Options) page.  
+For Pulsoid, see the [Pulsoid (RPC)](https://github.com/JanoschABR/neosoid/wiki/Pulsoid-Launch-Options) or [Pulsoid (Token)](https://github.com/JanoschABR/neosoid/wiki/Pulsoid-(Token)-Launch-Options) page.  
 For HypeRate, see the [HypeRate](https://github.com/JanoschABR/neosoid/wiki/HypeRate-Launch-Options) page.  
 
 Considering all this, a command to launch Neosoid on port 4444 and connect it to a Pulsoid Widget would be:  
