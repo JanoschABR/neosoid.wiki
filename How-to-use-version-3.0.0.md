@@ -34,6 +34,7 @@ The service identifier is `pulsoid`.
 | `input` | Yes | `107d0897-2eaf-4fff-a479-beac03014738` | The ID or URL of the Pulsoid widget.  |
 
 ## Pulsoid (using the API)
+The service identifier is `pulsoid-token`.
 | Name  | Required | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | `token` | Yes | --- | The API token provided by Pulsoid.  |  
@@ -41,6 +42,7 @@ The service identifier is `pulsoid`.
 *Note: The token must have access to the `data:heart_rate:read` scope*
 
 ## Hyperate
+The service identifier is `hyperate`.
 | Name  | Required | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | `device` | Yes | `A06DE` | The device ID shown in the Hyperate app.  |
